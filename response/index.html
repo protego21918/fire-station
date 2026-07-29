@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<!--
+  Adversary Wars simulation project, set in the fictional city of Adversary City.
+  City Firestation is a fictional facility in the fictional city of Adversary City.
+  This site was built for a simulated training/CTF scenario and is not intended
+  to represent, impersonate, or harm any real fire department, organization, or place.
+  No real personnel data, phone numbers, or addresses are used anywhere in this project.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Response Performance · City Firestation</title>
+  <meta name="description" content="Six months of response time and call volume data for City Firestation, Station 4, measured against the department's turnout time target." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="disclaimer" content="City Firestation is a fictional facility in the fictional city of Adversary City.
+  This site was built for a simulated training/CTF scenario and is not intended
+  to represent, impersonate, or harm any real fire department, organization, or place.
+  No real personnel data, phone numbers, or addresses are used anywhere in this project." />
+  <meta property="og:title" content="Response Performance · City Firestation" />
+  <meta property="og:description" content="Response time and call volume data for City Firestation, Station 4." />
+  <meta property="og:type" content="website" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none';" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='4' fill='%23A9251F'/%3E%3Cpath d='M12 3c-1.5 3.2-5 5-5 9.5a5 5 0 0 0 10 0c0-1.6-.8-3-1.6-4.3.6 1.2.9 2.4.9 3.3a3.3 3.3 0 0 1-6.6 0c0-4.3 3-6.2 2.3-8.5z' fill='%23F2E7CE'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+          <rect width="24" height="24" rx="4" fill="#A9251F" />
+          <path d="M12 3c-1.5 3.2-5 5-5 9.5a5 5 0 0 0 10 0c0-1.6-.8-3-1.6-4.3.6 1.2.9 2.4.9 3.3a3.3 3.3 0 0 1-6.6 0c0-4.3 3-6.2 2.3-8.5z" fill="#F2E7CE" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">City Firestation</span>
+          <span class="brand-sub">Station 4 · Adversary City · Est. 1971</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" id="nav-toggle">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../apparatus/index.html">Apparatus</a></li>
+          <li><a href="../safety/index.html">Safety</a></li>
+          <li><a href="index.html" aria-current="page">Response</a></li>
+          <li><a href="../command/index.html">Command</a></li>
+          <li><a href="../notices/index.html">Notices</a></li>
+        </ul>
+        <a class="btn btn-primary" href="../index.html#contact">Request a Tour</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="breadcrumb"><a href="../index.html">Home</a> / Response Performance</span>
+        <h1>Response Performance</h1>
+        <p class="lede">How fast Station 4's units turn out, and what kind of calls they answer, tracked month over month. Figures are illustrative and shown for demonstration purposes only.</p>
+        <div class="related-links">
+          <a href="../apparatus/index.html">See the units behind these numbers →</a>
+          <a href="../run-log/index.html">See this week's calls →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">This Month</span>
+          <h2>Speed and call mix.</h2>
+        </div>
+        <div class="gauge-row">
+          <div class="gauge-block reveal">
+            <div class="gauge-ring" aria-hidden="true">
+              <div class="gauge-center">
+                <span class="gauge-num">58s</span>
+                <span class="gauge-sub">of 90s target</span>
+              </div>
+            </div>
+            <div class="gauge-legend">
+              <h3>Average Turnout Time</h3>
+              <p>Time from alarm to wheels rolling. Station 4 turns out faster than the department's 90-second target on 64% of calls this month.</p>
+            </div>
+          </div>
+          <div class="gauge-block reveal">
+            <div class="gauge-ring gauge-calls" aria-hidden="true">
+              <div class="gauge-center">
+                <span class="gauge-num">2,400</span>
+                <span class="gauge-sub">calls / year</span>
+              </div>
+            </div>
+            <div class="gauge-legend">
+              <h3>Call Mix</h3>
+              <p>Medical calls make up most of Station 4's run volume.</p>
+              <ul class="gauge-key">
+                <li><span class="gauge-dot dot-medical" aria-hidden="true"></span>Medical, 78%</li>
+                <li><span class="gauge-dot dot-fire" aria-hidden="true"></span>Fire &amp; alarms, 14%</li>
+                <li><span class="gauge-dot dot-other" aria-hidden="true"></span>Rescue &amp; other, 8%</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Six-Month Trend</span>
+          <h2>February through July.</h2>
+        </div>
+        <div class="spec-table-wrap reveal">
+          <table class="stats-table">
+            <caption>Monthly call volume and turnout performance</caption>
+            <thead>
+              <tr>
+                <th scope="col">Month</th>
+                <th scope="col">Total Calls</th>
+                <th scope="col">Avg Turnout</th>
+                <th scope="col">Meeting 90s Target</th>
+                <th scope="col">Medical Calls</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>February</td><td>198</td><td>1:02</td><td>58%</td><td>76%</td></tr>
+              <tr><td>March</td><td>205</td><td>0:59</td><td>61%</td><td>77%</td></tr>
+              <tr><td>April</td><td>187</td><td>1:00</td><td>60%</td><td>75%</td></tr>
+              <tr><td>May</td><td>210</td><td>0:57</td><td>65%</td><td>79%</td></tr>
+              <tr><td>June</td><td>221</td><td>0:56</td><td>66%</td><td>80%</td></tr>
+              <tr><td>July</td><td>214</td><td>0:58</td><td>64%</td><td>78%</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="run-log-foot gauge-foot reveal">Figures are illustrative and shown for demonstration purposes only.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Reading the Target</span>
+          <h2>What the 90-second target measures.</h2>
+        </div>
+        <p class="reveal">The department sets a 90-second turnout target: the time between a crew getting the alarm and the rig pulling out of the bay. It does not include drive time to the scene, which varies by distance and traffic. Station 4 has met or beaten the target on about six calls out of ten over the past six months, with turnout times trending faster since April as more of the crew completed the department's dispatch-response drills.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-top">
+            <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+              <rect width="24" height="24" rx="4" fill="#A9251F" />
+              <path d="M12 3c-1.5 3.2-5 5-5 9.5a5 5 0 0 0 10 0c0-1.6-.8-3-1.6-4.3.6 1.2.9 2.4.9 3.3a3.3 3.3 0 0 1-6.6 0c0-4.3 3-6.2 2.3-8.5z" fill="#F2E7CE" />
+            </svg>
+            <span class="brand-name brand-name-invert">City Firestation</span>
+          </div>
+          <p>Station 4 of the Adversary City Fire Department, covering the west side of the city since 1971.</p>
+        </div>
+        <div>
+          <h3>Apparatus</h3>
+          <ul>
+            <li><a href="../apparatus/index.html#engine-4">Engine 4</a></li>
+            <li><a href="../apparatus/index.html#ladder-4">Ladder 4</a></li>
+            <li><a href="../apparatus/index.html#rescue-4">Rescue 4</a></li>
+            <li><a href="../apparatus/index.html#medic-4">Medic 4</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Community</h3>
+          <ul>
+            <li><a href="../safety/index.html">Safety Programs</a></li>
+            <li><a href="../notices/index.html">Notices &amp; Events</a></li>
+            <li><a href="../run-log/index.html">Call Log</a></li>
+            <li><a href="../command/index.html">Chain of Command</a></li>
+            <li><a href="../index.html#contact">Request a Tour</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li>220 Ladderline Road</li>
+            <li>Adversary City, AC 00000</li>
+            <li>555-0177</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="disclaimer">City Firestation and Adversary City are fictional. This site is part of the Adversary Wars simulated training scenario and is not affiliated with, and does not depict, any real fire department or organization.</p>
+        <p>&copy; <span id="year"></span> City Firestation, Adversary City (fictional).</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>

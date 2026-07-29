@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<!--
+  Adversary Wars simulation project, set in the fictional city of Adversary City.
+  City Firestation is a fictional facility in the fictional city of Adversary City.
+  This site was built for a simulated training/CTF scenario and is not intended
+  to represent, impersonate, or harm any real fire department, organization, or place.
+  No real personnel data, phone numbers, or addresses are used anywhere in this project.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Call Log · City Firestation</title>
+  <meta name="description" content="A week of dispatch calls answered by City Firestation, Station 4, with call-type codes explained." />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="disclaimer" content="City Firestation is a fictional facility in the fictional city of Adversary City.
+  This site was built for a simulated training/CTF scenario and is not intended
+  to represent, impersonate, or harm any real fire department, organization, or place.
+  No real personnel data, phone numbers, or addresses are used anywhere in this project." />
+  <meta property="og:title" content="Call Log · City Firestation" />
+  <meta property="og:description" content="A week of dispatch calls answered by City Firestation, Station 4." />
+  <meta property="og:type" content="website" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none';" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='4' fill='%23A9251F'/%3E%3Cpath d='M12 3c-1.5 3.2-5 5-5 9.5a5 5 0 0 0 10 0c0-1.6-.8-3-1.6-4.3.6 1.2.9 2.4.9 3.3a3.3 3.3 0 0 1-6.6 0c0-4.3 3-6.2 2.3-8.5z' fill='%23F2E7CE'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">
+        <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+          <rect width="24" height="24" rx="4" fill="#A9251F" />
+          <path d="M12 3c-1.5 3.2-5 5-5 9.5a5 5 0 0 0 10 0c0-1.6-.8-3-1.6-4.3.6 1.2.9 2.4.9 3.3a3.3 3.3 0 0 1-6.6 0c0-4.3 3-6.2 2.3-8.5z" fill="#F2E7CE" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">City Firestation</span>
+          <span class="brand-sub">Station 4 · Adversary City · Est. 1971</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" id="nav-toggle">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <span class="visually-hidden">Menu</span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul>
+          <li><a href="../apparatus/index.html">Apparatus</a></li>
+          <li><a href="../safety/index.html">Safety</a></li>
+          <li><a href="../response/index.html">Response</a></li>
+          <li><a href="../command/index.html">Command</a></li>
+          <li><a href="../notices/index.html">Notices</a></li>
+        </ul>
+        <a class="btn btn-primary" href="../index.html#contact">Request a Tour</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <span class="breadcrumb"><a href="../index.html">Home</a> / Call Log</span>
+        <h1>This Week's Call Log</h1>
+        <p class="lede">Every call Station 4's units answered this week, Monday through Friday. Figures are illustrative and shown for demonstration purposes only.</p>
+        <div class="related-links">
+          <a href="../response/index.html">See the performance stats behind these calls →</a>
+          <a href="../apparatus/index.html">See the units listed below →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Dispatch Record</span>
+          <h2>Monday through Friday.</h2>
+        </div>
+        <div class="log-table-wrap reveal">
+          <table class="log-table">
+            <thead>
+              <tr>
+                <th scope="col">Time</th>
+                <th scope="col">Unit</th>
+                <th scope="col">Call Type</th>
+                <th scope="col">Location</th>
+                <th scope="col">Disposition</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="log-date-row"><th colspan="5" scope="colgroup">Monday</th></tr>
+              <tr>
+                <td>05:58</td>
+                <td class="log-unit">M4</td>
+                <td>Medical, seizure</td>
+                <td>Foundry St</td>
+                <td><span class="log-disposition">Transported</span></td>
+              </tr>
+              <tr>
+                <td>08:21</td>
+                <td class="log-unit">E4</td>
+                <td>Alarm activation</td>
+                <td>Hearth Ave &amp; 3rd</td>
+                <td><span class="log-disposition is-false-alarm">False alarm</span></td>
+              </tr>
+              <tr>
+                <td>12:04</td>
+                <td class="log-unit">M4</td>
+                <td>Medical, laceration</td>
+                <td>Anvil Ln</td>
+                <td><span class="log-disposition">Transported</span></td>
+              </tr>
+              <tr>
+                <td>16:37</td>
+                <td class="log-unit">R4</td>
+                <td>Vehicle collision</td>
+                <td>Route 9 &amp; Timber Ct</td>
+                <td><span class="log-disposition">Cleared</span></td>
+              </tr>
+              <tr>
+                <td>21:12</td>
+                <td class="log-unit">M4</td>
+                <td>Medical, fall</td>
+                <td>Brookstone Dr</td>
+                <td><span class="log-disposition">Refused transport</span></td>
+              </tr>
+
+              <tr class="log-date-row"><th colspan="5" scope="colgroup">Tuesday</th></tr>
+              <tr>
+                <td>07:03</td>
+                <td class="log-unit">E4</td>
+                <td>Medical, chest pain</td>
+                <td>Maple Hollow</td>
+                <td><span class="log-disposition">Transported</span></td>
+              </tr>
+              <tr>
+                <td>09:45</td>
+                <td class="log-unit">L4</td>
+                <td>Structure fire, reported</td>
+                <td>Kiln St &amp; 8th</td>
+                <td><span class="log-disposition is-investigating">Extinguished, small</span></td>
+              </tr>
+              <tr>
+                <td>14:19</td>
+                <td class="log-unit">M4</td>
+                <td>Medical, breathing</td>
+                <td>Cinder Row</td>
+                <td><span class="log-disposition">Transported</span></td>
+              </tr>
+              <tr>
+                <td>18:52</td>
+                <td class="log-unit">R4</td>
+                <td>Service call, elevator entrapment</td>
+                <td>900 Cinderblock Ave</td>
+                <td><span class="log-disposition">Cleared</span></td>
+              </tr>
+
+              <tr class="log-date-row"><th colspan="5" scope="colgroup">Wednesday</th></tr>
+              <tr>
+                <td>06:30</td>
+                <td class="log-unit">M4</td>
+                <td>Medical, diabetic emergency</td>
+                <td>Ashwood Ct</td>
+                <td><span class="log-disposition">Transported</span></td>
+              </tr>
+              <tr>
+                <td>10:14</td>
+                <td class="log-unit">E4</td>
+                <td>Alarm activation</td>
+                <td>Foundry St</td>
+                <td><span class="log-disposition is-false-alarm">False alarm</span></td>
+              </tr>
+              <tr>
+                <td>13:58</td>
+                <td class="log-unit">M4</td>
+                <td>Medical, chest pain</td>
+                <td>Ladderline Rd &amp; 2nd</td>
+                <td><span class="log-disposition">Transported</span></td>
+              </tr>
+              <tr>
+                <td>19:26</td>
+                <td class="log-unit">E4</td>
+                <td>Mutual aid, structure fire</td>
+                <td>Outside primary district</td>
+                <td><span class="log-disposition">Assisted, returned to service</span></td>
+              </tr>
+
+              <tr class="log-date-row"><th colspan="5" scope="colgroup">Thursday</th></tr>
+              <tr>
+                <td>08:47</td>
+                <td class="log-unit">M4</td>
+                <td>Medical, fall</td>
+                <td>Timber Ct</td>
+                <td><span class="log-disposition">Transported</span></td>
+              </tr>
+              <tr>
+                <td>11:33</td>
+                <td class="log-unit">R4</td>
+                <td>Vehicle collision</td>
+                <td>Millbrook &amp; Route 9</td>
+                <td><span class="log-disposition">Cleared</span></td>
+              </tr>
+              <tr>
+                <td>15:09</td>
+                <td class="log-unit">M4</td>
+                <td>Medical, breathing</td>
+                <td>Hearth Ave</td>
+                <td><span class="log-disposition">Transported</span></td>
+              </tr>
+              <tr>
+                <td>22:41</td>
+                <td class="log-unit">L4</td>
+                <td>Alarm activation</td>
+                <td>Anvil Ln &amp; 5th</td>
+                <td><span class="log-disposition is-false-alarm">False alarm</span></td>
+              </tr>
+
+              <tr class="log-date-row"><th colspan="5" scope="colgroup">Friday (Today)</th></tr>
+              <tr>
+                <td>06:42</td>
+                <td class="log-unit">E4</td>
+                <td>Medical, chest pain</td>
+                <td>Ladderline Rd &amp; 6th</td>
+                <td><span class="log-disposition">Transported</span></td>
+              </tr>
+              <tr>
+                <td>07:15</td>
+                <td class="log-unit">E4</td>
+                <td>Alarm activation</td>
+                <td>900 Cinderblock Ave</td>
+                <td><span class="log-disposition is-false-alarm">False alarm</span></td>
+              </tr>
+              <tr>
+                <td>09:03</td>
+                <td class="log-unit">R4</td>
+                <td>Vehicle collision</td>
+                <td>Route 9 &amp; Millbrook</td>
+                <td><span class="log-disposition">Cleared</span></td>
+              </tr>
+              <tr>
+                <td>11:28</td>
+                <td class="log-unit">E4</td>
+                <td>Medical, fall</td>
+                <td>Ashwood Ct</td>
+                <td><span class="log-disposition">Transported</span></td>
+              </tr>
+              <tr>
+                <td>13:47</td>
+                <td class="log-unit">L4</td>
+                <td>Structure fire, reported</td>
+                <td>4th &amp; Kiln St</td>
+                <td><span class="log-disposition is-investigating">No fire found</span></td>
+              </tr>
+              <tr>
+                <td>15:10</td>
+                <td class="log-unit">E4</td>
+                <td>Medical, breathing</td>
+                <td>Cinder Row</td>
+                <td><span class="log-disposition">Transported</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="code-key reveal">
+          <p><strong>Medical</strong> · illness or injury requiring EMS evaluation</p>
+          <p><strong>Alarm activation</strong> · automatic fire alarm, cause unconfirmed at dispatch</p>
+          <p><strong>Structure fire</strong> · reported fire inside a building</p>
+          <p><strong>Service call</strong> · non-emergency assistance request</p>
+          <p><strong>Mutual aid</strong> · assisting a neighboring station's district</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand-top">
+            <svg class="brand-mark" viewBox="0 0 24 24" aria-hidden="true">
+              <rect width="24" height="24" rx="4" fill="#A9251F" />
+              <path d="M12 3c-1.5 3.2-5 5-5 9.5a5 5 0 0 0 10 0c0-1.6-.8-3-1.6-4.3.6 1.2.9 2.4.9 3.3a3.3 3.3 0 0 1-6.6 0c0-4.3 3-6.2 2.3-8.5z" fill="#F2E7CE" />
+            </svg>
+            <span class="brand-name brand-name-invert">City Firestation</span>
+          </div>
+          <p>Station 4 of the Adversary City Fire Department, covering the west side of the city since 1971.</p>
+        </div>
+        <div>
+          <h3>Apparatus</h3>
+          <ul>
+            <li><a href="../apparatus/index.html#engine-4">Engine 4</a></li>
+            <li><a href="../apparatus/index.html#ladder-4">Ladder 4</a></li>
+            <li><a href="../apparatus/index.html#rescue-4">Rescue 4</a></li>
+            <li><a href="../apparatus/index.html#medic-4">Medic 4</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Community</h3>
+          <ul>
+            <li><a href="../safety/index.html">Safety Programs</a></li>
+            <li><a href="../notices/index.html">Notices &amp; Events</a></li>
+            <li><a href="../command/index.html">Chain of Command</a></li>
+            <li><a href="../index.html#contact">Request a Tour</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Contact</h3>
+          <ul>
+            <li>220 Ladderline Road</li>
+            <li>Adversary City, AC 00000</li>
+            <li>555-0177</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="disclaimer">City Firestation and Adversary City are fictional. This site is part of the Adversary Wars simulated training scenario and is not affiliated with, and does not depict, any real fire department or organization.</p>
+        <p>&copy; <span id="year"></span> City Firestation, Adversary City (fictional).</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js" defer></script>
+</body>
+</html>
